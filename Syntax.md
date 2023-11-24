@@ -1,8 +1,8 @@
 ### BASIC EXPRESSIONS
-Forgotical is made up of expressions that do stuff. Here is an example of an expression statement:
-`MakeRoomForTheMemory:one`
-Here there are two parts, the expression and the arguments
-the expression here is 'MakeRoomForTheMemory', and the args are 'one'
+Forgotical is made up of expressions that do stuff. Here is an example of an expression statement:\n
+`MakeRoomForTheMemory:one`\n
+Here there are two parts, the expression and the arguments\n
+the expression here is 'MakeRoomForTheMemory', and the args are 'one'\n
 Multiple arguments must be separated with commas
 
 ### SANITISATION OF CODE
