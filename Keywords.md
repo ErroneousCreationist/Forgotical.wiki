@@ -3,7 +3,7 @@ Commit
 Description: Set a variable's value. If you use an existing variable, it sets it to the value.  
 Args: VARIABLENAME, VARIABLEVALUE  
  
-Retrieve 
+Retrieve  
 Description: Get a variable's value. Only does anything in sub-expressions.  
 Args: VARIABLENAME  
 
