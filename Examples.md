@@ -2,7 +2,7 @@ Here is an example of a loop that loops 10 times:
 
 > MakeRoomForTheMemory:one  
 > Commit:counter,zero  
-> \'this is where the loop starts'  
+> \\'this is where the loop starts'  
 > AddAVariableToTheFollowingVariable:counter,one  
 > PleaseAttemptToOutputTheFollowing:(Retrieve:counter)  
 > Remember:counter   
