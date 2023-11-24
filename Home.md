@@ -3,6 +3,6 @@
 Forgotical is an esoteric programming language that is super duper useful. I think.  
 
 Syntax: <https://github.com/ErroneousCreationist/Forgotical/wiki/Syntax>  
-Keywords:  
+Keywords: <https://github.com/ErroneousCreationist/Forgotical/wiki/Keyword>   
 Variables:  
 Control:  
