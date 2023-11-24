@@ -1,8 +1,8 @@
-Welcome to the Forgotical wiki!
+### Welcome to the Forgotical wiki!  
 
-Forgotical is an esoteric programming language that is super duper useful. I think.
+Forgotical is an esoteric programming language that is super duper useful. I think.  
 
-Syntax:
-Keywords:
-Variables:
-Control:
+Syntax: <https://github.com/ErroneousCreationist/Forgotical/wiki/Syntax>  
+Keywords:  
+Variables:  
+Control:  
