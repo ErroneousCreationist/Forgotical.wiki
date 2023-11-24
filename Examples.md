@@ -17,4 +17,4 @@ Here is an example of a program that asks the user for 2 words, and then prints 
 > Commit:'word2',(PleaseGetInputFromTheUser:'a')  
 > OutputTheFollowingWithNoNewline:(Retrieve:'word1')  
 > OutputTheFollowingWithNoNewline:' '  
-> OutputTheFollowingWithNoNewline:(Retrieve:'word2')
+> PleaseAttemptToOutputTheFollowing:(Retrieve:'word2')
