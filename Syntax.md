@@ -10,6 +10,9 @@ Using single quotation marks, you can put strings. These are ignored by the inte
 `MakeRoomForTheMemory:'one'`   
 Note that any single quotes with a tilde directly before them are ignored.  
 
+### ILLEGAL STUFF
+Spaces and numbers are banned, and the code will error immediately if you have any outside of quotes. Don't think you can still use numbers normally, as they will not work for the maths, so you must type them out as text.  
+
 ### SUB EXPRESSIONS
 Sub expressions are expressions that are replaced with their equivalent value. For example:  
 `PleaseAttemptToOutputTheFollowing:(Retrieve:variablename)`  
@@ -23,4 +26,9 @@ In sub expressions, the square brackets must be inside the parenthesis, like thi
 `PleaseAttemptToOutputTheFollowing:([CommitPointer:pointername,one])`  
 
 ### ILLEGAL EXPRESSIONS
-Some expressions cannot be placed inside sub expressions. These include: goto statements, Destroy statements, endprogram statements
+Some expressions cannot be placed inside sub expressions. These include: goto statements, Destroy statements, endprogram statements.
+
+### COMMENTS
+You can put comments by using a single backslash, like this:  
+`\'Comment here!'`  
+It might be prudent to put the actual text in quotation marks so the interpreter doesn't catch it for using spaces or numbers  
