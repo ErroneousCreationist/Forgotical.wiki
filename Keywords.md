@@ -39,7 +39,7 @@ PleaseDestroyAndForgetTheFollowingVariableForeverYesIAmSure
 Description: Destroy a variable (permanently).  
 Args: VARIABLENAME  
 
-CommitPointer: Creates a pointer.  
+CommitPointer  
 Description: Create a pointer that points to a variable. The second argument must be a line number with the desired target variables declaration. In a sub-expression, it creates the pointer and returns the pointed value.  
 Args: POINTERNAME, TARGETLINE (number)  
 
