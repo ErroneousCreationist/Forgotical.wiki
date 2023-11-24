@@ -5,9 +5,10 @@ Here there are two parts, the expression and the arguments
 the expression here is 'MakeRoomForTheMemory', and the args are 'one'  
 Multiple arguments must be separated with commas  
 
-### SANITISATION OF CODE
-You can put - to represent spaces (before I add quotation marks support). You cannot put commas yet, so you cannot print 'Hello, World' at the moment.  
-Numbers have to be represented by their string equivalent, for example 2014 is 'two thousand and fourteen', in the code it would have to be 'two-thousand-and-fourteen'  
+### STRINGS
+Using single quotation marks, you can put strings. These are ignored by the interpreter, meaning you can put whitespace, numbers, colons, commas, anything in them. They are not mandatory, you can still just put 'one' without any quotes as an argument, but if you need to have spaces then they are required. Example:   
+`MakeRoomForTheMemory:'one'`   
+Note that any single quotes with a tilde directly before them are ignored.  
 
 ### SUB EXPRESSIONS
 Sub expressions are expressions that are replaced with their equivalent value. For example:  
