@@ -12,7 +12,7 @@ Description: Refreshes the interpreters memory about a specific variable or poin
 Args: VARIABLENAME  
 
 MakeRoomForTheMemory  
-Description: Allocate memory so that you can create variables (required for Commit).  
+Description: Allocate memory so that you can create variables (required for Commit). If you try to allocate more than one, the interpreter might get angry at you, if you are unlucky. 
 Args: MEMORYAMOUNT (number)  
 
 AddAVariableToTheFollowingVariable   
