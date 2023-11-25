@@ -25,6 +25,14 @@ Some expressions, relating to pointers, must be protected with square brackets, 
 In sub expressions, the square brackets must be inside the parenthesis, like this:  
 `PleaseAttemptToOutputTheFollowing:([CommitPointer:pointername,one])`  
 
+### ERROR HANDLING  
+You can ignore an error by putting it in curly brackets {}  
+In lines with pointers, they must be outside of the square brackets.   
+Sub-expressions must also have their own error handling curly braces, which must be inside their parenthesis.  
+This does not make the line exempt from the whitespace or numbers ban.  
+Example:  
+`{[CommitPointer:'pointername',({Retrieve:'variable that does not exist'})]}`
+
 ### ILLEGAL EXPRESSIONS
 Some expressions cannot be placed inside sub expressions. These include: goto statements, Destroy statements, endprogram statements.
 
