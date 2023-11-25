@@ -4,7 +4,7 @@ Description: Set a variable's value. If you use an existing variable, it sets it
 Args: VARIABLENAME, VARIABLEVALUE  
  
 Retrieve  
-Description: Get a variable's value. Only does anything in sub-expressions.  
+Description: Get a variable's value. Only does anything in sub-expressions.   
 Args: VARIABLENAME  
 
 Remember  
@@ -12,7 +12,7 @@ Description: Refreshes the interpreters memory about a specific variable or poin
 Args: VARIABLENAME  
 
 MakeRoomForTheMemory  
-Description: Allocate memory so that you can create variables (required for Commit). If you try to allocate more than one, the interpreter might get angry at you, if you are unlucky. 
+Description: Allocate memory so that you can create variables (required for Commit). If you try to allocate more than one, the interpreter might get angry at you, if you are unlucky.  
 Args: MEMORYAMOUNT (number)  
 
 AddAVariableToTheFollowingVariable   
