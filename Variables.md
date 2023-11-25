@@ -14,7 +14,7 @@ Yes. Everything is a string.
 For numbers, you must type them out. Like this:  
 `Commit:'number','one hundred and thirty five'`  
 Or this:  
-`Commit:'hugenumber','thirty one thousand nine hundred and eighty four'`. 
+`Commit:'hugenumber','thirty one thousand nine hundred and eighty four'`   
 Be careful: if you type it wrong, then it will turn into zero! Or be really wrong!  
 
 ### Forgetfulness...  
