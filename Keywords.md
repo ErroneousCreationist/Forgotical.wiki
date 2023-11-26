@@ -102,8 +102,8 @@ Args: CONSTNAME
 
 ForgetValueFromLongTermMemory  
 Description: Destroys a constant.  
-Args: CONSTNAME  
+Args: CONSTNAME   
 
 BranchLikeATree  
-Description: Like a switch-case statement in any other language. The first argument is the value to compare, the second is the default line to go to (if no conditions are met), and all arguments after this are comparison value and target-line pairs. If the comparisionvalue is equal to the input value, then it goes to that ones target line. There must be at least one pair, and there is no limit to how many you can have.
-Args: VALUE, DEFAULTLINE (number), COMPARISIONVALUE1, TARGETLINE1 (number), COMPARISIONVALUE2, TARGETLINE2 (number), and so on.
+Description: Like a switch-case statement in any other language. The first argument is the value to compare, the second is the default line to go to (if no conditions are met), and all arguments after this are comparison value and target-line pairs. If the comparisionvalue is equal to the input value, then it goes to that ones target line. There must be at least one pair, and there is no limit to how many you can have.  
+Args: VALUE, DEFAULTLINE (number), COMPARISIONVALUE1, TARGETLINE1 (number), COMPARISIONVALUE2, TARGETLINE2 (number), and so on.  
