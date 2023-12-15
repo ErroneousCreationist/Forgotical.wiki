@@ -19,7 +19,7 @@ This is useful for single comparisons, but if you have something that can be one
 
 ## BranchLikeATree
 This is your switch case. It looks like this:   
-`BranchLikeATree:(Retrieve:'operation')`  
+`BranchLikeATree:(Retrieve:'operation'),'twenty','add','thirteen','sub','fourteen','mul','fifteen','div','sixteen'`  
 This looks like a lot, but its quite simple really. It does the following:  
 * Get a variable's value (unrelated, but it is probably how you will be using it)
 * Starting from the third argument, compares it with every second argument (e.g. 'add','sub', so on)
