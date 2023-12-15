@@ -19,10 +19,10 @@ This is useful for single comparisons, but if you have something that can be one
 
 ## BranchLikeATree
 This is your switch case. It looks like this:   
-`BranchLikeATree:(Retrieve:'operation'),'twenty','add','thirteen','sub','fourteen','mul','fifteen','div','sixteen'`  
+`BranchLikeATree:(Retrieve:'operation'),'twenty','add','thirteen','sub','fourteen'`  
 This looks like a lot, but its quite simple really. It does the following:  
 * Get a variable's value (unrelated, but it is probably how you will be using it)
-* Starting from the third argument, compares it with every second argument (e.g. 'add','sub', so on)
+* Starting from the third argument, compares it with every second argument (e.g. 'add','sub')
 * If it is equal to one of these, it goes to the corresponding line (e.g. for 'add' it is 'thirteen', for 'sub' its 'fourteen')
 * If it is not equal to any of the pairs, go to the line specified by the second argument.  
 This is very useful for stuff like the branching maths example.  
