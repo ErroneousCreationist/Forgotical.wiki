@@ -37,7 +37,7 @@ These are the most complex control manipulation ever gets in Forgotical. Heres t
 `[CommitLinePointer:'function','six','seven']`  
 `[DoLinePointer:'function']`  
 `EndTheProgramAndOutputTheFollowingYesIAmCompletelySure:(Retrieve:'var')`  
-`Commit:'var','funnier variable value'`
+`Commit:'var','funnier variable value'`  
 `\'this is filler'`     
 Here is how this works:  
 * Control flows normally until it reaches line 3. This executes the line pointer created on line 2. As such, control is passed to line 6.
